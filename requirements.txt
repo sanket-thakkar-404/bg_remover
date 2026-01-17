@@ -1,0 +1,6 @@
+flask
+rembg
+pillow
+numpy
+onnxruntime
+gunicorn
